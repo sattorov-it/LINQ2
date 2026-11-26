@@ -1,0 +1,14 @@
+C:\Users\Vali\Desktop\LING2\bin\Debug\net10.0\LING2.exe
+C:\Users\Vali\Desktop\LING2\bin\Debug\net10.0\LING2.deps.json
+C:\Users\Vali\Desktop\LING2\bin\Debug\net10.0\LING2.runtimeconfig.json
+C:\Users\Vali\Desktop\LING2\bin\Debug\net10.0\LING2.dll
+C:\Users\Vali\Desktop\LING2\bin\Debug\net10.0\LING2.pdb
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.AssemblyInfoInputs.cache
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.AssemblyInfo.cs
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.csproj.CoreCompileInputs.cache
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.dll
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\refint\LING2.dll
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.pdb
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\LING2.genruntimeconfig.cache
+C:\Users\Vali\Desktop\LING2\obj\Debug\net10.0\ref\LING2.dll
